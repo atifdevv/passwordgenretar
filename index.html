@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Genrater</title>
+    <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    
+    <div class="container">
+        <div class="password-display" id="passwordDisplay">
+            <p class="password-text" id="passwordText"></p>
+                <button class="copy-btn" id="copyBtn">
+                     <img src="14-JavaScript-Project-Random-Password-Generator-With-Copy-to-Clipboard-Feature-YouTube-12-04-2025_05_42_AM.png" class="copy-icon">           
+                </button>
+        </div>
+
+        <div class="options">
+            <!-- Uppercase -->
+             <div class="option">
+                <label class="checkbox-wrapper">
+                    <input type="checkbox"  id="uppercase">
+                    <span class="checkmark"></span>
+                </label>
+                <label for="uppercase">Uppercase</label>
+             </div>
+
+             <!-- Lowercase -->
+             <div class="option">
+                <label class="checkbox-wrapper">
+                    <input type="checkbox"  id="lowercase" checked>
+                    <span class="checkmark"></span>
+                </label>
+                <label for="lowercase">Lowercase</label>
+             </div>
+
+             <!-- Number -->
+             <div class="option">
+                <label class="checkbox-wrapper">
+                    <input type="checkbox"  id="number">
+                    <span class="checkmark"></span>
+                </label>
+                <label for="number">Number</label>
+             </div>
+
+             <!-- symbols -->
+             <div class="option">
+                <label class="checkbox-wrapper">
+                    <input type="checkbox"  id="symbols" checked>
+                    <span class="checkmark"></span>
+                </label>
+                <label for="symbols">Symbols</label>
+             </div>
+
+        </div>
+
+        <div class="slider-container">
+            <label for="lengthSlider" class="slider-label">Password Length</label>
+            <div class="slider-wrapper">
+                <input type="range" min="4" max="32"  id="lengthSlider" class="slider" value="12">
+                <div class="length-display" id="lengthDisplay">
+                    12
+                </div>
+            </div>
+
+        </div>
+         <button class="generate-btn" id="genrateBtn">Genrate Password</button>
+
+
+    </div>
+
+    <div  id="copiedmessage" class="copied-message">
+Copied to clipboard!
+    </div>
+
+
+    <script src="main.js"></script>
+</body>
+</html>
+
